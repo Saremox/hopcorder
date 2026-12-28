@@ -7,7 +7,7 @@
 # The Go image is pinned by digest (Dependabot updates it). Its tag names the
 # Go release, which must equal go.mod's toolchain line (CI checks): release
 # binaries are built with that toolchain, the images with this one.
-FROM --platform=$BUILDPLATFORM golang:1.27.4@sha256:fe517acaa580cc7915457080f850c37e618b3c1e750f98b58fc6429b605147a1 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5@sha256:3e9fdd830830e9c6005d172aefd8a14aa1fd193c9975c6cb244b7810173f6d1a AS build
 WORKDIR /src
 COPY . .
 ARG TARGETOS TARGETARCH
